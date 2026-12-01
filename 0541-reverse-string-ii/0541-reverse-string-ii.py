@@ -3,7 +3,8 @@ class Solution:
         if len(s)<k:
             return s[::-1]
 
-        arr=[i for i in s]
+        # arr=[i for i in s]
+        arr=list(s)
         
         
 
